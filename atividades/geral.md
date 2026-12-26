@@ -21,6 +21,7 @@ ultima_atualizacao: 26/12/2026
     background: linear-gradient(160deg, var(--cne-verde) 0%, var(--cne-verde-escuro) 100%);
     color: #fff; text-decoration: none;
   }
+  .cartao-atividade-inscricoes { background: linear-gradient(160deg, #2879a5 0%, #003d66 100%); }
   .cartao-atividade h2 { color: #fff; font-size: 19px; margin: 0 0 8px; }
   .cartao-atividade p { font-size: 13.5px; line-height: 1.5; margin: 0; opacity: .92; }
   .cartao-atividade:hover { outline: 2px solid rgba(255,255,255,0.6); outline-offset: -2px; }
@@ -29,18 +30,18 @@ ultima_atualizacao: 26/12/2026
     padding: 0 28px 56px; background: #fff;
   }
   .linha-tempo-atividades h2 { margin: 0 0 26px; color: var(--azul-marinho); font-size: 1.35rem; }
-  .linha-tempo-scroll { overflow-x: auto; padding: 8px 2px 18px; scrollbar-color: #9ab7c8 #eef3f6; }
+  .linha-tempo-scroll { padding: 8px 2px 18px; }
   .linha-tempo {
-    position: relative; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr));
-    gap: 14px; min-width: 1620px; margin: 0; padding: 0; list-style: none;
+    position: relative; display: flex; flex-direction: column;
+    gap: 14px; margin: 0; padding: 0; list-style: none;
   }
   .linha-tempo::before {
-    content: ""; position: absolute; top: 13px; left: 9%; right: 9%; height: 4px;
-    border-radius: 4px; background: linear-gradient(90deg, #8ca99c 0%, #8ca99c 89%, #78a9c2 89%, #78a9c2 100%);
+    content: ""; position: absolute; top: 12px; bottom: 12px; left: 13px; width: 4px;
+    border-radius: 4px; background: linear-gradient(180deg, #8ca99c 0%, #8ca99c 89%, #78a9c2 89%, #78a9c2 100%);
   }
-  .linha-tempo-item { position: relative; min-width: 0; padding-top: 34px; }
+  .linha-tempo-item { position: relative; min-width: 0; padding-left: 42px; }
   .linha-tempo-boia {
-    position: absolute; top: 3px; left: 12px; width: 24px; height: 24px;
+    position: absolute; top: 12px; left: 3px; width: 24px; height: 24px;
     border: 4px solid #fff; border-radius: 50%; background: #55836b;
     box-shadow: 0 0 0 2px #55836b;
   }
@@ -69,17 +70,13 @@ ultima_atualizacao: 26/12/2026
 <div class="espaco-hero-generico" aria-hidden="true"></div>
 
 <div class="grelha-atividades">
-  <a class="cartao-atividade" href="{{ '/atividades/inscricoes.html' | relative_url }}">
+  <a class="cartao-atividade cartao-atividade-inscricoes" href="{{ '/atividades/inscricoes.html' | relative_url }}">
     <h2>Inscrições</h2>
     <p>Consulta e inscreve-te nas atividades abertas do agrupamento.</p>
   </a>
   <a class="cartao-atividade" href="{{ '/atividades/acanat-2026.html' | relative_url }}">
-    <h2>ACANAT 2026</h2>
-    <p>O Acampamento de Natal do Agrupamento, em Sesimbra.</p>
-  </a>
-  <a class="cartao-atividade" href="{{ '/atividades/halloween-2026.html' | relative_url }}">
-    <h2>Halloween 2026</h2>
-    <p>O Acampamento de Halloween da IV Secção, na Covilhã.</p>
+    <h2><span aria-hidden="true">✦ </span>ACANAT 2026</h2>
+    <p>O Natal em comunidade, inspirado pelo nascimento de Jesus, pela esperança e pela partilha.</p>
   </a>
   <a class="cartao-atividade" href="{{ '/atividades/acagrup-2026.html' | relative_url }}">
     <h2>ACAGRUP 2026</h2>
@@ -97,7 +94,7 @@ ultima_atualizacao: 26/12/2026
 
 <section class="linha-tempo-atividades" aria-labelledby="titulo-linha-tempo">
   <h2 id="titulo-linha-tempo">A nossa rota de atividades</h2>
-  <div class="linha-tempo-scroll" tabindex="0" aria-label="Linha do tempo de atividades; desliza horizontalmente para consultar todas as datas">
+  <div class="linha-tempo-scroll" aria-label="Linha do tempo vertical de atividades">
     <ol class="linha-tempo">
       <li class="linha-tempo-item linha-tempo-passado">
         <span class="linha-tempo-boia" aria-hidden="true"></span>
@@ -137,14 +134,6 @@ ultima_atualizacao: 26/12/2026
           <time datetime="2026-10-24">24 outubro 2026</time>
           <h3>Investidura de Guias</h3>
           <p>Compromisso de serviço e responsabilidade para com o seu grupo (Bando, Tripulação, Equipagem ou Companha).</p>
-        </a>
-      </li>
-      <li class="linha-tempo-item linha-tempo-passado">
-        <span class="linha-tempo-boia" aria-hidden="true"></span>
-        <a class="linha-tempo-cartao" href="{{ '/atividades/halloween-2026.html' | relative_url }}">
-          <time datetime="2026-10-30">30 outubro–1 novembro 2026</time>
-          <h3>Acampamento de Halloween</h3>
-          <p>Atividade da IV Secção, Comunidade 88.</p>
         </a>
       </li>
       <li class="linha-tempo-item linha-tempo-passado">

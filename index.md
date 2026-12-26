@@ -46,7 +46,7 @@ ultima_atualizacao: 10/10/2026
         {% endfor %}
       </span>
       {% else %}
-      <img class="foto-destaque{% unless noticia_destaque.imagem %} noticia-imagem-padrao{% endunless %}{% if noticia_destaque.imagem_posicao == 'top' %} noticia-imagem-topo{% endif %}{% if noticia_destaque.imagem_ajuste == 'contain' %} noticia-imagem-conter{% endif %}{% if noticia_destaque.imagem_formato == 'retrato' %} noticia-imagem-retrato{% endif %}" src="{{ noticia_destaque.imagem | default: '/assets/img/marca/Logo929.jpg' | relative_url }}" alt="">
+      <img class="foto-destaque{% unless noticia_destaque.imagem %} noticia-imagem-padrao{% endunless %}{% if noticia_destaque.imagem_posicao == 'top' %} noticia-imagem-topo{% endif %}{% if noticia_destaque.imagem_ajuste == 'contain' %} noticia-imagem-conter{% endif %}{% if noticia_destaque.imagem_formato == 'retrato' %} noticia-imagem-retrato{% endif %}" src="{{ noticia_destaque.imagem | default: '/assets/img/marca/Logo929.jpg' | relative_url }}" alt="{{ noticia_destaque.imagem_alt | default: noticia_destaque.title | escape }}">
       {% endif %}
       <h2>{{ noticia_destaque.title }}</h2>
       {% if noticia_destaque.prioridade == 1 %}<span class="noticia-selo-prioridade">Prioridade</span>{% endif %}
