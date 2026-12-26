@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Equipa | Agrupamento 929 - Belém
+description: "Conhece a Direção e as Equipas de Animação do Agrupamento 929 - Belém."
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 ---

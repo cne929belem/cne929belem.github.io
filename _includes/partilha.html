@@ -1,0 +1,20 @@
+{%- comment -%}
+  Descrição da página e caixa de pré-visualização nas partilhas (WhatsApp,
+  Facebook…). Cada página pode definir no front matter:
+    description: "Uma frase sobre a página."
+    imagem_partilha: /assets/img/partilha/nome.jpg   (1200×630, menos de 300 KB)
+  Sem esses campos, usa a descrição do site e a imagem do Agrupamento.
+{%- endcomment -%}
+{%- assign partilha_descricao = page.description | default: site.description -%}
+{%- assign partilha_imagem = page.imagem_partilha | default: '/assets/img/partilha/agrupamento.jpg' -%}
+<meta name="description" content="{{ partilha_descricao | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_PT">
+    <meta property="og:site_name" content="Agrupamento 929 - Belém">
+    <meta property="og:title" content="{{ page.title | default: site.name | escape }}">
+    <meta property="og:description" content="{{ partilha_descricao | escape }}">
+    <meta property="og:url" content="{{ page.url | replace: '/index.html', '/' | absolute_url }}">
+    <meta property="og:image" content="{{ partilha_imagem | absolute_url }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">

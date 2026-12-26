@@ -1,6 +1,8 @@
 ---
 layout: default
 title: I - Alcateia 102 | Agrupamento 929 - Belém
+description: "Alcateia 102: a secção dos Lobitos, dos 6 aos 10 anos, no Agrupamento 929 - Belém."
+imagem_partilha: /assets/img/partilha/alcateia.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 23/10/2026
 seccao_slug: alcateia

@@ -1,0 +1,164 @@
+---
+title: "Rumo à Promessa | II - Flotilha 110"
+description: "Atravessa o Grand Line com a Flotilha 110: 24 provas, cinco ilhas e um tesouro até à tua Promessa."
+imagem_partilha: /assets/img/partilha/flotilha.jpg
+---
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title }}</title>
+{% include partilha.html %}<link rel="icon" type="image/x-icon" href="{{ '/assets/img/marca/Logo929.ico' | relative_url }}">
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6ecd2;--surf:#fffaf0;--ink:#2b1d10;--mut:#7a6648;--sea:#1d6fa5;--sea2:#0e4a74;--red:#c8372d;--gold:#d9a21b;--ok:#2e8b57;--line:#d8c59a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10202e;--surf:#17303f;--ink:#f3e8cc;--mut:#a9b9c4;--sea:#4aa3d8;--sea2:#2b7fb0;--red:#ef5b4f;--gold:#f0bf3f;--ok:#4cc38a;--line:#2d4d61;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10202e;--surf:#17303f;--ink:#f3e8cc;--mut:#a9b9c4;--sea:#4aa3d8;--sea2:#2b7fb0;--red:#ef5b4f;--gold:#f0bf3f;--ok:#4cc38a;--line:#2d4d61;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1,h2,.pirata{font-family:"Pirata One",Georgia,serif;font-weight:400;letter-spacing:.5px}
+header{text-align:center;padding:10px 0 4px}
+h1{font-size:clamp(30px,8vw,46px);margin:0;color:var(--red)}
+.sub{color:var(--mut);margin:2px 0 0;font-size:14px}
+.hud{display:flex;gap:10px;margin:14px 0}
+.card{background:var(--surf);border:2px solid var(--line);border-radius:14px;padding:12px 14px}
+.hud .card{flex:1;text-align:center}
+.big{font-size:26px;font-family:"Pirata One",Georgia,serif;color:var(--gold)}
+.lbl{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:1px}
+.bar{height:10px;border-radius:6px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sea),var(--gold));transition:width .5s}
+.sea{position:relative;margin:8px 0 14px;padding:26px 6px 14px;border-radius:16px;background:linear-gradient(var(--sea),var(--sea2));overflow:hidden}
+.sea:before{content:"";position:absolute;inset:auto 0 0 0;height:14px;background:repeating-radial-gradient(circle at 10px 14px,transparent 0 6px,rgba(255,255,255,.25) 7px 8px);opacity:.7}
+.route{display:flex;justify-content:space-between;position:relative;gap:2px}
+.route:before{content:"";position:absolute;left:8%;right:8%;top:30px;border-top:3px dashed rgba(255,255,255,.55)}
+.isl{flex:1;background:none;border:0;color:#fff;cursor:pointer;text-align:center;padding:0;font:inherit;position:relative}
+.isl .ic{display:grid;place-items:center;width:60px;height:60px;margin:0 auto;border-radius:50%;background:#f2dfaa;border:3px solid #fff;font-size:28px;transition:transform .2s}
+.isl[aria-pressed="true"] .ic{transform:scale(1.15);border-color:var(--gold);box-shadow:0 0 0 4px rgba(255,220,100,.45)}
+.isl.done .ic{background:var(--ok)}
+.isl .nm{display:block;font-size:11px;margin-top:6px;line-height:1.15;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.isl .ct{font-size:11px;opacity:.9}
+.ship{position:absolute;top:-6px;font-size:22px;transition:left .8s;transform:translateX(-50%);pointer-events:none}
+.panel h2{margin:0 0 2px;font-size:28px;color:var(--sea)}
+.panel p.d{margin:0 0 12px;color:var(--mut);font-size:14px}
+.pv{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--surf);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:12px;margin:0 0 8px;font:inherit;cursor:pointer;transition:.15s}
+.pv:hover{border-color:var(--gold)}
+.pv .ck{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:16px;color:transparent;margin-top:1px}
+.pv[aria-pressed="true"]{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--surf))}
+.pv[aria-pressed="true"] .ck{background:var(--ok);border-color:var(--ok);color:#fff}
+.pv b{display:block}
+.pv small{color:var(--mut)}
+.pop{animation:pop .4s}
+@keyframes pop{50%{transform:scale(1.03)}}
+.btns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+button.act{background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;cursor:pointer}
+button.act.alt{background:transparent;color:var(--mut);border:2px solid var(--line)}
+.wanted{display:none;margin-top:18px;text-align:center;background:#ecd7a0;color:#3a2713;border:6px double #5a3a1a;border-radius:6px;padding:20px 16px}
+.wanted.show{display:block;animation:pop .6s}
+.wanted h2{font-size:clamp(36px,10vw,56px);margin:0;letter-spacing:4px}
+.wanted .face{font-size:64px;margin:4px 0}
+.wanted input{font:inherit;font-family:"Pirata One",Georgia,serif;font-size:26px;text-align:center;background:transparent;border:0;border-bottom:2px solid #5a3a1a;color:#3a2713;width:90%;max-width:360px}
+.wanted .rw{font-family:"Pirata One",Georgia,serif;font-size:34px;margin:6px 0}
+.voltar{color:var(--sea);font-weight:700;font-size:14px;text-decoration:none}
+.note{color:var(--mut);font-size:12px;text-align:center;margin:18px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="voltar" href="{{ '/flotilha/geral.html' | relative_url }}">← Flotilha 110</a>
+<header>
+<h1>Rumo à Promessa</h1>
+<p class="sub">Flotilha 110 Vasco da Gama · Atravessa o Grand Line e conquista o teu One Piece</p>
+</header>
+
+<div class="hud">
+<div class="card"><div class="lbl">Recompensa</div><div class="big" id="bounty">฿ 0</div></div>
+<div class="card"><div class="lbl">Provas</div><div class="big" id="cnt">0/24</div><div class="bar"><i id="pb"></i></div></div>
+</div>
+
+<div class="sea"><div class="route" id="route"></div><div class="ship" id="ship">⛵</div></div>
+
+<div class="card panel" id="panel"></div>
+
+<div class="wanted" id="wanted">
+<div class="pirata" style="letter-spacing:6px;font-size:22px">PROCURADO PARA A PROMESSA</div>
+<h2>WANTED</h2>
+<div class="face">🏴‍☠️</div>
+<input id="nm" placeholder="O teu nome" maxlength="28" aria-label="O teu nome">
+<div class="rw" id="rw">฿ 1.200.000</div>
+<div>Moço(a) pronto(a) a fazer a Promessa</div>
+</div>
+
+<div class="btns"><button class="act alt" id="reset">Recomeçar viagem</button></div>
+<p class="note">Cada prova é confirmada com o teu dirigente: explica, mostra ou faz, e só depois tocas para marcar. O teu nome e o teu progresso ficam guardados apenas neste aparelho.</p>
+</div>
+
+<script>
+const ISLES=[
+{id:"o",ic:"🏝️",nm:"Ilha das Origens",d:"Onde tudo começou: o Escutismo, o CNE e o teu Agrupamento.",p:[
+["Quando e como surgiu o Escutismo e o CNE?","Conta a história ao dirigente"],
+["Como se organiza o teu Agrupamento? E o CNE?","Explica as secções e os órgãos"],
+["Conheces a vida de Baden-Powell?","Conta os momentos mais importantes"],
+["Conheces o livro “Escutismo para Rapazes”?","Sabes de que trata e porque é importante?"],
+["Reconheces que o Escutismo é uma fraternidade mundial?","Dá exemplos de como nos ligamos aos outros escuteiros"]]},
+{id:"p",ic:"⚓",nm:"Ilha da Promessa",d:"Os valores que guiam todos os escuteiros do mundo.",p:[
+["Conheces a Lei, os Princípios e a Promessa?","Diz o que cada um significa"],
+["Já sabes rezar a oração do Escuta?","Recita-a ao dirigente"],
+["Conheces a saudação e sabes o que ela significa?","Faz a saudação e explica-a"],
+["Conheces a fórmula da Promessa e o que significa?","Diz a fórmula e explica-a"],
+["Conheces o uniforme e os distintivos de função dos dirigentes?","Identifica os distintivos"]]},
+{id:"f",ic:"🚢",nm:"Ilha da Flotilha",d:"A adesão à secção: como se organizam os Moços.",p:[
+["Como se organizam os Moços?","Explica a organização da Flotilha"],
+["Quais são os Cargos existentes nas Tripulações?","Diz quais são e o que faz cada um"],
+["Quais os símbolos e qual a Mística da Flotilha?","Mostra os símbolos e explica a mística"],
+["Conheces o Patrono da II secção, da Flotilha e o animal da tua Tripulação?","Diz os três e porquê"]]},
+{id:"t",ic:"🧭",nm:"Ilha da Tripulação",d:"Viver, aventurar e escolher o rumo da tua etapa de Conhecimento.",p:[
+["Já sabes trabalhar e viver em Tripulação?","Dá exemplos do dia a dia da tua Tripulação"],
+["Já participaste numa Aventura?","Conta como foi"],
+["Já conheces as Áreas e os Trilhos que terás de escolher na etapa de Conhecimento?","Diz quais são e qual te interessa"],
+["Conheces os projetos existentes para os Moços?","Enumera alguns projetos"]]},
+{id:"n",ic:"🪢",nm:"Ilha dos Nós",d:"Prova final de marinheiro: mostra que sabes dar os nós.",p:[
+["Nó direito","Dá o nó e diz para que serve"],
+["Nó correr","Dá o nó e diz para que serve"],
+["Nó porco","Dá o nó e diz para que serve"],
+["Nó tripé","Dá o nó e diz para que serve"],
+["Cabeça de cotovia","Dá o nó e diz para que serve"],
+["Ligação botão em esquadria","Faz a ligação e diz para que serve"]]}
+];
+const KEY="grandline-promessa-v1",TOTAL=ISLES.reduce((a,i)=>a+i.p.length,0);
+let st={done:{},name:""},cur=0;
+try{const s=localStorage.getItem(KEY);if(s)st=JSON.parse(s)}catch(e){}
+const $=id=>document.getElementById(id);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const fmt=n=>"฿ "+n.toLocaleString("pt-PT");
+const cnt=i=>ISLES[i].p.filter((_,k)=>st.done[i+"-"+k]).length;
+function render(){
+ const total=Object.keys(st.done).filter(k=>st.done[k]).length;
+ $("cnt").textContent=total+"/"+TOTAL;$("pb").style.width=(total/TOTAL*100)+"%";
+ $("bounty").textContent=fmt(total*50000);$("rw").textContent=fmt(TOTAL*50000);
+ $("route").innerHTML=ISLES.map((s,i)=>{const c=cnt(i),dn=c===s.p.length;
+  return `<button class="isl ${dn?"done":""}" aria-pressed="${i===cur}" data-i="${i}"><span class="ic">${dn?"✔":s.ic}</span><span class="nm">${s.nm}</span><span class="ct">${c}/${s.p.length}</span></button>`}).join("");
+ let next=ISLES.findIndex((s,i)=>cnt(i)<s.p.length);if(next<0)next=ISLES.length-1;
+ const pos=(next+.5)/ISLES.length*100;$("ship").style.left=pos+"%";
+ const s=ISLES[cur];
+ $("panel").innerHTML=`<h2>${s.ic} ${s.nm}</h2><p class="d">${s.d}</p>`+s.p.map((p,k)=>{const on=!!st.done[cur+"-"+k];
+  return `<button class="pv" aria-pressed="${on}" data-k="${k}"><span class="ck">✔</span><span><b>${p[0]}</b><small>${p[1]}</small></span></button>`}).join("")+
+  (cnt(cur)===s.p.length?`<p class="pirata" style="font-size:22px;color:var(--ok);margin:8px 0 0">Ilha conquistada! ${cur<ISLES.length-1?"Segue para a próxima ➜":"O tesouro é teu!"}</p>`:"");
+ $("wanted").classList.toggle("show",total===TOTAL);
+ $("nm").value=st.name||"";
+}
+document.addEventListener("click",e=>{
+ const i=e.target.closest(".isl");if(i){cur=+i.dataset.i;render();return}
+ const p=e.target.closest(".pv");if(p){const key=cur+"-"+p.dataset.k;st.done[key]=!st.done[key];save();render();
+  const b=document.querySelector('.pv[data-k="'+p.dataset.k+'"]');if(b)b.classList.add("pop");
+  if(cnt(cur)===ISLES[cur].p.length&&st.done[key]&&cur<ISLES.length-1){setTimeout(()=>{cur++;render();window.scrollTo({top:0,behavior:"smooth"})},900)}}
+});
+$("nm").addEventListener("input",e=>{st.name=e.target.value;save()});
+$("reset").onclick=()=>{if(confirm("Recomeçar a viagem do zero?")){st={done:{},name:""};cur=0;save();render()}};
+render();
+</script>
+</body>
+</html>

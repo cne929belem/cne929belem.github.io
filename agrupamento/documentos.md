@@ -1,5 +1,6 @@
 ---
 title: Documentos | Agrupamento 929 - Belém
+description: "Documentos do Agrupamento 929 - Belém: admissão, seguro escutista e documentos do ano escutista."
 main_class: pagina-com-hero
 layout: default
 ultima_atualizacao: 22/10/2026

@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Vivência | IV - Comunidade 88
+description: "Imaginário, mística, símbolos, progresso e preparação para as Promessas na Comunidade 88."
+imagem_partilha: /assets/img/partilha/comunidade.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 22/10/2026
 seccao_slug: comunidade

@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Programa | I - Alcateia 102
+description: "O calendário de atividades da Alcateia 102."
+imagem_partilha: /assets/img/partilha/alcateia.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 seccao_slug: alcateia

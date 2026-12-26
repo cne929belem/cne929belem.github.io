@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Vivência | III - Frota 98
+description: "Imaginário, mística, símbolos, progresso e preparação para as Promessas na Frota 98."
+imagem_partilha: /assets/img/partilha/frota.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 22/10/2026
 seccao_slug: frota

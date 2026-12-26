@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Promessas | Agrupamento 929 - Belém
+description: "As Promessas de 2026 do Agrupamento 929 - Belém, com o álbum de fotografias."
+imagem_partilha: /assets/img/partilha/promessas.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 ---

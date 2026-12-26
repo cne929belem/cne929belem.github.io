@@ -1,6 +1,8 @@
 ---
 layout: default
 title: III - Frota 98 | Agrupamento 929 - Belém
+description: "Frota 98: a secção dos Marinheiros, dos 14 aos 18 anos, no Agrupamento 929 - Belém."
+imagem_partilha: /assets/img/partilha/frota.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 22/10/2026
 seccao_slug: frota

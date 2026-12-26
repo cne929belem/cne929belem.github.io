@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Inscrições em Atividades | Agrupamento 929 - Belém
+description: "Inscrições abertas nas atividades do Agrupamento 929 - Belém."
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 ---

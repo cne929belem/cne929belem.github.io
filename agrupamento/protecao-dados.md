@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Proteção de Dados | Agrupamento 929 - Belém
+description: "Como são tratados os dados pessoais e as imagens dos associados."
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 ---
