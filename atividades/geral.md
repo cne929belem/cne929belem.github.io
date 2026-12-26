@@ -30,12 +30,12 @@ ultima_atualizacao: 26/12/2026
   .linha-tempo-atividades h2 { margin: 0 0 26px; color: var(--azul-marinho); font-size: 1.35rem; }
   .linha-tempo-scroll { overflow-x: auto; padding: 8px 2px 18px; scrollbar-color: #9ab7c8 #eef3f6; }
   .linha-tempo {
-    position: relative; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr));
-    gap: 14px; min-width: 1440px; margin: 0; padding: 0; list-style: none;
+    position: relative; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 14px; min-width: 1620px; margin: 0; padding: 0; list-style: none;
   }
   .linha-tempo::before {
     content: ""; position: absolute; top: 13px; left: 9%; right: 9%; height: 4px;
-    border-radius: 4px; background: linear-gradient(90deg, #8ca99c 0%, #8ca99c 87%, #78a9c2 87%, #78a9c2 100%);
+    border-radius: 4px; background: linear-gradient(90deg, #8ca99c 0%, #8ca99c 89%, #78a9c2 89%, #78a9c2 100%);
   }
   .linha-tempo-item { position: relative; min-width: 0; padding-top: 34px; }
   .linha-tempo-boia {
@@ -75,6 +75,10 @@ ultima_atualizacao: 26/12/2026
   <a class="cartao-atividade" href="{{ '/atividades/acanat-2026.html' | relative_url }}">
     <h2>ACANAT 2026</h2>
     <p>O Acampamento de Natal do Agrupamento, em Sesimbra.</p>
+  </a>
+  <a class="cartao-atividade" href="{{ '/atividades/halloween-2026.html' | relative_url }}">
+    <h2>Halloween 2026</h2>
+    <p>O Acampamento de Halloween da IV Secção, na Covilhã.</p>
   </a>
   <a class="cartao-atividade" href="{{ '/atividades/acagrup-2026.html' | relative_url }}">
     <h2>ACAGRUP 2026</h2>
@@ -132,6 +136,14 @@ ultima_atualizacao: 26/12/2026
           <time datetime="2026-10-24">24 outubro 2026</time>
           <h3>Investidura de Guias</h3>
           <p>Compromisso de serviço e responsabilidade para com a patrulha.</p>
+        </a>
+      </li>
+      <li class="linha-tempo-item linha-tempo-passado">
+        <span class="linha-tempo-boia" aria-hidden="true"></span>
+        <a class="linha-tempo-cartao" href="{{ '/atividades/halloween-2026.html' | relative_url }}">
+          <time datetime="2026-10-30">30 outubro–1 novembro 2026</time>
+          <h3>Acampamento de Halloween</h3>
+          <p>Atividade da IV Secção, Comunidade 88.</p>
         </a>
       </li>
       <li class="linha-tempo-item linha-tempo-passado">
