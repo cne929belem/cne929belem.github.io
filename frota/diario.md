@@ -10,6 +10,14 @@ seccao_nome: III - Frota 98
 seccao_cor: '#39374C'
 ---
 <style>
+	.frota-diario-registo-conteudo { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 16px; margin-top: 14px; }
+	.frota-diario-registo-foto { display: block; width: auto; max-width: 100%; height: 155px; object-fit: contain; border-radius: 8px; }
+	.frota-diario-registo-texto { margin: 0; line-height: 1.6; }
+	@media (max-width: 600px) {
+		.frota-diario-registo-conteudo { grid-template-columns: 1fr; }
+	}
+</style>
+<style>
 	.frota-diario-equipagens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 28px; }
 	.frota-diario-equipagem { min-width: 0; color: var(--azul-marinho); text-align: center; text-decoration: none; }
 	.frota-diario-equipagem img { display: block; width: 100%; height: 155px; margin-bottom: 5px; border-radius: 7px; object-fit: contain; }
@@ -47,6 +55,14 @@ seccao_cor: '#39374C'
 				<span>Luís de Camões</span>
 			</a>
 		</div>
+		<article class="info-block" id="angariacao-de-fundos">
+			<h3>Angariação de Fundos</h3>
+			<p><strong>Data:</strong> <time datetime="2026-12-13">13 de dezembro de 2026</time></p>
+			<div class="frota-diario-registo-conteudo">
+				<img class="frota-diario-registo-foto" src="{{ '/assets/img/atividades/26angariacao-fundos.jpeg' | relative_url }}" alt="Elementos da Frota 98 a participar na angariação de fundos" width="413" height="310" loading="lazy">
+				<p class="frota-diario-registo-texto">Durante a manhã, a angariação decorreu junto ao Padrão dos Descobrimentos e contou com a venda de bolos, salames e bolachas feitos pelos nossos escuteiros, além de chás e cafés. Apesar do frio, teve grande adesão de quem por ali passava. Foi uma manhã de muita animação e uma angariação muito frutífera para todos.</p>
+			</div>
+		</article>
 		<div style="margin-top: 40px; text-align: left;">
 			<div class="doc-link pendente">
 				<div>

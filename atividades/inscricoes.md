@@ -56,11 +56,6 @@ ultima_atualizacao: 26/12/2026
                     <h3>Encontro APLs e Guias de Patrulha Jamboree</h3>
                     <p>Atividade exclusiva para participantes do Jamboree.</p>
                 </a>
-                <a class="timeline-item" href="{{ '/atividades/halloween-2026.html' | relative_url }}">
-                    <time datetime="2026-10-30">30 out a 1 nov 2026</time>
-                    <h3>Acampamento de Halloween</h3>
-                    <p>Atividade da IV Secção, Comunidade 88</p>
-                </a>
                 <a class="timeline-item" href="{{ '/agrupamento/noticias.html#conselho-guias-investidura-guias' | relative_url }}">
                     <time datetime="2026-10-24">24 out 2026</time>
                     <h3>Conselho de Guias</h3>

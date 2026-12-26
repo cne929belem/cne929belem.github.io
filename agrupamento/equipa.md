@@ -276,7 +276,7 @@ ultima_atualizacao: 26/12/2026
       <div class="pessoa-cartao">
         <img class="insignia-lado" src="{{ '/assets/img/equipa/candidato_dirigente.png' | relative_url }}" alt="">
         <img class="foto-pessoa" src="{{ '/assets/img/equipa/joana-silva.jpg' | relative_url }}" alt="Joana Silva">
-        <div><p class="funcao">Aspirante a Dirigente</p><p class="nome">Joana Silva (Leoa Irónica)</p></div>
+        <div><p class="funcao">Aspirante a Dirigente</p><p class="nome">Joana Silva (Caravela Irónica)</p></div>
       </div>
     </div>
   </details>

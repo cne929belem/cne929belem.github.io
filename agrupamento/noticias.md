@@ -62,7 +62,7 @@ ultima_atualizacao: 10/10/2026
       {% endfor %}
     </div>
     {% else %}
-    <img class="noticia-arquivo-imagem{% unless noticia.imagem %} noticia-arquivo-imagem-padrao{% endunless %}{% if noticia.imagem_ajuste == 'contain' %} noticia-arquivo-imagem-conter{% endif %}{% if noticia.imagem_posicao == 'top' %} noticia-arquivo-imagem-topo{% endif %}{% if noticia.imagem_formato == 'retrato' %} noticia-arquivo-imagem-retrato{% endif %}" src="{{ noticia.imagem | default: '/assets/img/marca/Logo929.jpg' | relative_url }}" alt="">
+    <img class="noticia-arquivo-imagem{% unless noticia.imagem %} noticia-arquivo-imagem-padrao{% endunless %}{% if noticia.imagem_ajuste == 'contain' %} noticia-arquivo-imagem-conter{% endif %}{% if noticia.imagem_posicao == 'top' %} noticia-arquivo-imagem-topo{% endif %}{% if noticia.imagem_formato == 'retrato' %} noticia-arquivo-imagem-retrato{% endif %}" src="{{ noticia.imagem | default: '/assets/img/marca/Logo929.jpg' | relative_url }}" alt="{{ noticia.imagem_alt | default: noticia.title | escape }}">
     {% endif %}
     <div class="noticia-arquivo-conteudo">
       <p class="noticia-arquivo-meta">

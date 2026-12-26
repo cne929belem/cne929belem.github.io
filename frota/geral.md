@@ -32,7 +32,7 @@ seccao_cor: '#39374C'
             <div class="equipa-seccao-grelha frota-equipa-animacao">
             <div class="pessoa-seccao"><img src="{{ '/assets/img/equipa/chefe_unidade.png' | relative_url }}" alt="Insígnia de Chefe de Unidade"><img src="{{ '/assets/img/equipa/ricardo-isaias_equipa.jpg' | relative_url }}" alt="Ricardo Isaías"><div><small>Chefe de Unidade</small><strong>Ricardo Isaías (Axolote)</strong></div></div>
             <div class="pessoa-seccao"><img src="{{ '/assets/img/equipa/candidato_dirigente.png' | relative_url }}" alt="Insígnia de Noviço a Dirigente"><img src="{{ '/assets/img/equipa/simao-pereira_equipa.jpg' | relative_url }}" alt="Simão Pereira"><div><small>Noviço a Dirigente</small><strong>Simão Pereira (Sapo)</strong></div></div>
-            <div class="pessoa-seccao"><img src="{{ '/assets/img/equipa/candidato_dirigente.png' | relative_url }}" alt="Insígnia de Aspirante a Dirigente"><img src="{{ '/assets/img/equipa/joana-silva.jpg' | relative_url }}" alt="Joana Silva"><div><small>Aspirante a Dirigente</small><strong>Joana Silva (Leoa Irónica)</strong></div></div>
+            <div class="pessoa-seccao"><img src="{{ '/assets/img/equipa/candidato_dirigente.png' | relative_url }}" alt="Insígnia de Aspirante a Dirigente"><img src="{{ '/assets/img/equipa/joana-silva.jpg' | relative_url }}" alt="Joana Silva"><div><small>Aspirante a Dirigente</small><strong>Joana Silva (Caravela Irónica)</strong></div></div>
             </div>
             <h3 class="section-title" style="color: var(--cor-seccao); margin-top: 18px;">As Equipagens</h3>
             {% include frota-equipagens.html %}
