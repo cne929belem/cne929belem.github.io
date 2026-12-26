@@ -2,7 +2,7 @@
 layout: default
 title: Inscrições em Atividades | Agrupamento 929 - Belém
 main_class: pagina-com-hero
-ultima_atualizacao: 10/10/2026
+ultima_atualizacao: 26/12/2026
 ---
 {% comment %}
   Lista todas as inscrições com "ativo: true", da coleção _inscricoes/.
@@ -45,10 +45,20 @@ ultima_atualizacao: 10/10/2026
                     <h3>Encontro do Contingente Português</h3>
                     <p>Atividade exclusiva para participantes do Jamboree.</p>
                 </a>
+                <a class="timeline-item" href="{{ '/atividades/acampamento-natal-2026.html' | relative_url }}">
+                    <time>[DATA]</time>
+                    <h3>Acampamento de Natal</h3>
+                    <p>Atividade de Agrupamento</p>
+                </a>
                 <a class="timeline-item timeline-item-jamboree" href="{{ '/assets/docs/Circular 06 CNE.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
                     <time datetime="2026-11-21">21 nov 2026</time>
                     <h3>Encontro APLs e Guias de Patrulha Jamboree</h3>
                     <p>Atividade exclusiva para participantes do Jamboree.</p>
+                </a>
+                <a class="timeline-item" href="{{ '/atividades/acampamento-halloween-2026.html' | relative_url }}">
+                    <time>[DATA]</time>
+                    <h3>Acampamento de Halloween</h3>
+                    <p>Atividade da IV Secção, Comunidade 88</p>
                 </a>
                 <a class="timeline-item" href="{{ '/agrupamento/noticias.html#conselho-guias-investidura-guias' | relative_url }}">
                     <time datetime="2026-10-24">24 out 2026</time>

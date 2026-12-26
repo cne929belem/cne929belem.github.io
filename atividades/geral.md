@@ -2,7 +2,7 @@
 layout: default
 title: Atividades | 929 - Belém
 main_class: pagina-com-hero
-ultima_atualizacao: 10/10/2026
+ultima_atualizacao: 26/12/2026
 ---
 <style>
   .pagina-cabecalho { position: relative; z-index: 2; max-width: 1200px; height: 100%; margin: 0 auto; padding: 78px 28px 22px; color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
@@ -30,12 +30,12 @@ ultima_atualizacao: 10/10/2026
   .linha-tempo-atividades h2 { margin: 0 0 26px; color: var(--azul-marinho); font-size: 1.35rem; }
   .linha-tempo-scroll { overflow-x: auto; padding: 8px 2px 18px; scrollbar-color: #9ab7c8 #eef3f6; }
   .linha-tempo {
-    position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
-    gap: 14px; min-width: 1260px; margin: 0; padding: 0; list-style: none;
+    position: relative; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 14px; min-width: 1620px; margin: 0; padding: 0; list-style: none;
   }
   .linha-tempo::before {
     content: ""; position: absolute; top: 13px; left: 9%; right: 9%; height: 4px;
-    border-radius: 4px; background: linear-gradient(90deg, #8ca99c 0%, #8ca99c 71%, #78a9c2 71%, #78a9c2 100%);
+    border-radius: 4px; background: linear-gradient(90deg, #8ca99c 0%, #8ca99c 89%, #78a9c2 89%, #78a9c2 100%);
   }
   .linha-tempo-item { position: relative; min-width: 0; padding-top: 34px; }
   .linha-tempo-boia {
@@ -71,6 +71,14 @@ ultima_atualizacao: 10/10/2026
   <a class="cartao-atividade" href="{{ '/atividades/inscricoes.html' | relative_url }}">
     <h2>Inscrições</h2>
     <p>Consulta e inscreve-te nas atividades abertas do agrupamento.</p>
+  </a>
+  <a class="cartao-atividade" href="{{ '/atividades/acampamento-natal-2026.html' | relative_url }}">
+    <h2>Acampamento de Natal</h2>
+    <p>Atividade de Agrupamento. [POR PREENCHER]</p>
+  </a>
+  <a class="cartao-atividade" href="{{ '/atividades/acampamento-halloween-2026.html' | relative_url }}">
+    <h2>Acampamento de Halloween</h2>
+    <p>Atividade da IV Secção, Comunidade 88. [POR PREENCHER]</p>
   </a>
   <a class="cartao-atividade" href="{{ '/atividades/acagrup-2026.html' | relative_url }}">
     <h2>ACAGRUP 2026</h2>
@@ -130,12 +138,28 @@ ultima_atualizacao: 10/10/2026
           <p>Compromisso de serviço e responsabilidade para com a patrulha.</p>
         </a>
       </li>
-      <li class="linha-tempo-item linha-tempo-futuro">
+      <li class="linha-tempo-item linha-tempo-passado">
+        <span class="linha-tempo-boia" aria-hidden="true"></span>
+        <a class="linha-tempo-cartao" href="{{ '/atividades/acampamento-halloween-2026.html' | relative_url }}">
+          <time>[DATA]</time>
+          <h3>Acampamento de Halloween</h3>
+          <p>Atividade da IV Secção, Comunidade 88.</p>
+        </a>
+      </li>
+      <li class="linha-tempo-item linha-tempo-passado">
         <span class="linha-tempo-boia" aria-hidden="true"></span>
         <a class="linha-tempo-cartao" href="{{ '/assets/docs/Circular 06 CNE.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
           <time datetime="2026-11-21">21 novembro 2026</time>
           <h3>Encontro APLs e Guias de Patrulha Jamboree</h3>
           <p>Atividade exclusiva para participantes do Jamboree.</p>
+        </a>
+      </li>
+      <li class="linha-tempo-item linha-tempo-passado">
+        <span class="linha-tempo-boia" aria-hidden="true"></span>
+        <a class="linha-tempo-cartao" href="{{ '/atividades/acampamento-natal-2026.html' | relative_url }}">
+          <time>[DATA]</time>
+          <h3>Acampamento de Natal</h3>
+          <p>Atividade de Agrupamento.</p>
         </a>
       </li>
       <li class="linha-tempo-item linha-tempo-futuro">
