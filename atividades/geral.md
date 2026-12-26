@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Atividades | 929 - Belém
+description: "As atividades do Agrupamento 929 - Belém, as realizadas e as próximas."
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 ---

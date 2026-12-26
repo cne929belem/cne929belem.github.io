@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Geral | IV - Comunidade 88
+description: "Comunidade 88: a secção dos Companheiros, dos 18 aos 22 anos, no Agrupamento 929 - Belém."
+imagem_partilha: /assets/img/partilha/comunidade.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 seccao_slug: comunidade

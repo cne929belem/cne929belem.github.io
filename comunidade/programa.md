@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Programa | IV - Comunidade 88
+description: "O calendário de atividades da Comunidade 88."
+imagem_partilha: /assets/img/partilha/comunidade.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 seccao_slug: comunidade

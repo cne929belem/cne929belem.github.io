@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Programa | III - Frota 98
+description: "O calendário de atividades da Frota 98."
+imagem_partilha: /assets/img/partilha/frota.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 seccao_slug: frota

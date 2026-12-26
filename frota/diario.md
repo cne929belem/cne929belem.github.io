@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Diário de Bordo | III - Frota 98
+description: "O Diário de Bordo da Frota 98: memórias e registos das atividades."
+imagem_partilha: /assets/img/partilha/frota.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 seccao_slug: frota

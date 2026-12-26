@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Notícias | Agrupamento 929 - Belém
+description: "Todas as notícias do Agrupamento 929 - Belém."
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 ---

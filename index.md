@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 929 - Belém | Corpo Nacional de Escutas
+description: "Notícias, atividades e secções do Agrupamento 929 - Belém, escuteiros marítimos do CNE na Doca de Recreio de Belém, em Lisboa."
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 ---

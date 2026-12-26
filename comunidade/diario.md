@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Diário de Bordo | IV - Comunidade 88
+description: "O Diário de Bordo da Comunidade 88: memórias e registos das atividades."
+imagem_partilha: /assets/img/partilha/comunidade.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 seccao_slug: comunidade

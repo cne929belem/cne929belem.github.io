@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Diário de Bordo | I - Alcateia 102
+description: "O Diário de Bordo da Alcateia 102: memórias e registos das atividades."
+imagem_partilha: /assets/img/partilha/alcateia.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 seccao_slug: alcateia

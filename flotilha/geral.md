@@ -1,8 +1,10 @@
 ---
 layout: default
 title: II - Flotilha 110 | Agrupamento 929 - Belém
+description: "Flotilha 110: a secção dos Moços, dos 10 aos 14 anos, no Agrupamento 929 - Belém."
+imagem_partilha: /assets/img/partilha/flotilha.jpg
 main_class: pagina-com-hero
-ultima_atualizacao: 10/10/2026
+ultima_atualizacao: 26/12/2026
 seccao_slug: flotilha
 seccao_nome: II - Flotilha 110
 seccao_cor: '#6678A6'
@@ -68,6 +70,7 @@ seccao_cor: '#6678A6'
                 <a href="mailto:mocos.929@escutismo.pt">✉️ Enviar email à Flotilha 110</a>
             </div>
         </div>
+        <a href="{{ '/flotilha/rumo-a-promessa.html' | relative_url }}" class="quick-link-card" style="margin-bottom: 24px;"><span class="quick-link-icon">🏴‍☠️</span><h3>Rumo à Promessa</h3><span class="seccao-link-legenda">Joga e prepara a tua Promessa: 24 provas em cinco ilhas →</span></a>
         <div class="geral-grelha">
             <div><h3 class="section-title" style="color: var(--cor-seccao);">🌐 A Flotilha no CNE</h3><p class="seccao-geral-texto">Para além do que partilhamos sobre a nossa Flotilha 110 marítima, o Corpo Nacional de Escutas tem informação nacional dedicada à II Secção (Moços), com mais informação sobre o método, o percurso e o Sistema de Progresso.</p><a href="https://escutismo.pt/exploradores-10-aos-14-anos/" target="_blank" rel="noopener noreferrer" class="quick-link-card"><span class="quick-link-icon">🧭</span><h3>Página Oficial da Flotilha — CNE</h3><span class="seccao-link-legenda">escutismo.pt ↗</span></a></div>
             <div><h3 class="section-title" style="color: var(--cor-seccao);">👕 O nosso Uniforme e Insígnias</h3><p class="seccao-geral-texto">Clica nos cartões abaixo para consultares os documentos oficiais e recursos detalhados da secção.</p><div class="quick-links-grid"><a href="{{ '/assets/docs/uniforme-maritimo_v2024-2.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" class="quick-link-card"><span class="quick-link-icon">👔</span><h3>Uniforme de Moços</h3><span class="seccao-link-legenda">Abrir PDF 📄</span></a><a href="{{ '/assets/docs/insignia_maritimo-1.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" class="quick-link-card"><span class="quick-link-icon">⚓</span><h3>Insígnias da Flotilha</h3><span class="seccao-link-legenda">Abrir PDF 📄</span></a></div></div>

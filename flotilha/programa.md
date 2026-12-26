@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Programa | II - Flotilha 110
+description: "O calendário de atividades da Flotilha 110."
+imagem_partilha: /assets/img/partilha/flotilha.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 seccao_slug: flotilha

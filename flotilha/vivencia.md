@@ -1,8 +1,10 @@
 ---
 layout: default
 title: Vivência | II - Flotilha 110
+description: "Imaginário, mística, símbolos, progresso e preparação para as Promessas na Flotilha 110."
+imagem_partilha: /assets/img/partilha/flotilha.jpg
 main_class: pagina-com-hero
-ultima_atualizacao: 22/10/2026
+ultima_atualizacao: 26/12/2026
 seccao_slug: flotilha
 seccao_nome: II - Flotilha 110
 seccao_cor: '#6678A6'
@@ -265,6 +267,7 @@ seccao_cor: '#6678A6'
                 <summary>🏆 Treino para as Promessas</summary>
                 <div class="acordeao-content treino-centro">
                     <p style="margin-bottom: 20px;">Testa os teus conhecimentos e prepara-te para a Promessa! Escolhe o que queres estudar.</p>
+                    <p style="margin-bottom: 20px;">Já sabes tudo? Mostra as tuas provas ao teu dirigente no jogo <a class="vivencia-link" href="{{ '/flotilha/rumo-a-promessa.html' | relative_url }}">Rumo à Promessa</a>.</p>
 
                     <div id="estudo-intro" class="treino-botoes">
                         <button onclick="iniciarEstudoPromessas('movimento')" class="btn" style="background-color: var(--azul-marinho);">Adesão ao Movimento</button>

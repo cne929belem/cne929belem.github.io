@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Diário de Bordo | II - Flotilha 110
+description: "O Diário de Bordo da Flotilha 110: memórias e registos das atividades."
+imagem_partilha: /assets/img/partilha/flotilha.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 seccao_slug: flotilha

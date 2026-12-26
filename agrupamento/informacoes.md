@@ -1,8 +1,9 @@
 ---
 layout: default
 title: Informações Gerais | Agrupamento 929 - Belém
+description: "Quem somos, contactos, localização e valores da quota anual do Agrupamento 929 - Belém."
 main_class: pagina-com-hero
-ultima_atualizacao: 10/10/2026
+ultima_atualizacao: 26/12/2026
 ---
 
 <style>
@@ -100,6 +101,7 @@ ultima_atualizacao: 10/10/2026
                     <p style="line-height: 1.6; margin-bottom: 20px;">Os novos elementos devem pagar a quota com o preenchimento da <a href="{{ '/assets/docs/Proposta_de_Admissao_929.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" style="color: var(--azul-claro); font-weight: 700;">ficha de inscrição</a>. Antes da entrega da ficha de inscrição e pagamento da quota, os novos elementos não podem participar em atividades extraordinárias.</p>
 
                     <h4 style="color: var(--azul-marinho); margin-bottom: 10px;">Valores da quota anual (por agregado familiar)</h4>
+                    <p style="line-height: 1.6; margin-bottom: 10px;">O primeiro elemento paga 110 € e cada irmão paga 105 € (menos 5 €).</p>
                     <div style="overflow-x: auto; margin-bottom: 20px;">
                         <table style="width: 100%; border-collapse: collapse; text-align: center; font-size: 0.95rem; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
                             <tr style="background-color: var(--azul-marinho); color: white;">
@@ -109,10 +111,10 @@ ultima_atualizacao: 10/10/2026
                                 <th style="padding: 12px; border: 1px solid #eee;">4 elementos</th>
                             </tr>
                             <tr>
-                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">-- €</td>
-                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">-- €</td>
-                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">-- €</td>
-                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">-- €</td>
+                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">110 €</td>
+                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">215 €</td>
+                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">320 €</td>
+                                <td style="padding: 12px; border: 1px solid #eee; font-weight: bold;">425 €</td>
                             </tr>
                         </table>
                     </div>

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 2026 - Sesimbra | ACANAT
+description: "O Acampamento de Natal do Agrupamento 929 - Belém, em Sesimbra, de 18 a 20 de dezembro de 2026."
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 ---

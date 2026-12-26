@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 2026 - Ilha dos Cavalos | ACAGRUP
+description: "O Segredo da Ilha Perdida: o Acampamento de Agrupamento 2026, na Ilha dos Cavalos."
 main_class: pagina-com-hero
 ultima_atualizacao: 10/10/2026
 ---

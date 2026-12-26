@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Acampamento de Halloween 2026 | IV - Comunidade 88
+description: "O Acampamento de Halloween da Comunidade 88, na Covilhã, de 30 de outubro a 1 de novembro de 2026."
+imagem_partilha: /assets/img/partilha/comunidade.jpg
 main_class: pagina-com-hero
 ultima_atualizacao: 26/12/2026
 ---

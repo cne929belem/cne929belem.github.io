@@ -8,7 +8,7 @@
 
     <title>{{ page.title | default: site.name }}</title>
 
-    <meta name="description" content="{{ site.description }}">
+    {% include partilha.html %}
     {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
     {% if page.redirect_to %}<meta http-equiv="refresh" content="0;url={{ page.redirect_to | relative_url }}">{% endif %}
     <meta name="keywords" content="Escuteiros, Marítimos, CNE 929, Belém, Agrupamento 929, Escutismo Marítimo, Lisboa, Corpo Nacional de Escutas">
