@@ -2,7 +2,7 @@
 layout: default
 title: Programa | I - Alcateia 102
 main_class: pagina-com-hero
-ultima_atualizacao: 10/10/2026
+ultima_atualizacao: 26/12/2026
 seccao_slug: alcateia
 seccao_nome: I - Alcateia 102
 seccao_cor: '#E9B708'

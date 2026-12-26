@@ -106,8 +106,8 @@
 </style>
 
 <section class="card programa-calendarios" style="--cor-seccao: {{ page.seccao_cor }};">
-    <h2>Calendário de atividades · 2026</h2>
-    <p class="programa-calendarios-intro">Atividades da secção em outubro, novembro e dezembro.</p>
+    <h2>Calendário de atividades · 2027</h2>
+    <p class="programa-calendarios-intro">Atividades da secção em janeiro, fevereiro e março.{% unless page.programa_eventos %} As datas serão anunciadas em breve.{% endunless %}</p>
     {% if page.programa_eventos or page.programa_dias_livres %}
     <div class="programa-legenda" aria-label="Legenda do calendário">
         {% if page.programa_eventos %}<span class="programa-legenda-item"><span class="programa-legenda-cor programa-legenda-atividade" aria-hidden="true"></span>Atividade</span>{% endif %}
@@ -115,9 +115,9 @@
     </div>
     {% endif %}
     <div class="programa-meses">
-        {% include programa-calendario-mes.html nome="Outubro" mes_num="10" offset="3" dias="31" ano="2026" %}
-        {% include programa-calendario-mes.html nome="Novembro" mes_num="11" offset="6" dias="30" ano="2026" %}
-        {% include programa-calendario-mes.html nome="Dezembro" mes_num="12" offset="1" dias="31" ano="2026" %}
+        {% include programa-calendario-mes.html nome="Janeiro" mes_num="01" offset="4" dias="31" ano="2027" %}
+        {% include programa-calendario-mes.html nome="Fevereiro" mes_num="02" offset="0" dias="28" ano="2027" %}
+        {% include programa-calendario-mes.html nome="Março" mes_num="03" offset="0" dias="31" ano="2027" %}
     </div>
     {% if page.programa_notas %}
     <footer class="programa-notas" aria-label="Notas do programa">

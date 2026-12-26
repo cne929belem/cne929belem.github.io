@@ -7,9 +7,9 @@
 {% endif %}
 {% assign ultimo_indice = celulas | minus: 1 %}
 {% assign mes_formatado = include.mes_num | prepend: "0" | slice: -2, 2 %}
-<article class="programa-mes" aria-label="Calendário de {{ include.nome }} de 2026">
-    <h3>{{ include.nome }} 2026</h3>
-    <div class="programa-calendario" role="grid" aria-label="{{ include.nome }} de 2026">
+<article class="programa-mes" aria-label="Calendário de {{ include.nome }} de {{ include.ano }}">
+    <h3>{{ include.nome }} {{ include.ano }}</h3>
+    <div class="programa-calendario" role="grid" aria-label="{{ include.nome }} de {{ include.ano }}">
         <span class="programa-dia-semana" role="columnheader">Seg</span>
         <span class="programa-dia-semana" role="columnheader">Ter</span>
         <span class="programa-dia-semana" role="columnheader">Qua</span>
@@ -32,7 +32,7 @@
                 {% if page.programa_dias_livres contains data_calendario %}
                     {% assign dia_livre = true %}
                 {% endif %}
-                <div class="programa-dia{% if evento_dia %} programa-dia-atividade{% elsif dia_livre %} programa-dia-livre{% endif %}" role="gridcell" aria-label="{{ dia }} de {{ include.nome | downcase }} de 2026{% if evento_dia %}: atividade{% if evento_dia.titulo %} · {{ evento_dia.titulo }}{% endif %}{% elsif dia_livre %}: data livre de atividade{% endif %}">
+                <div class="programa-dia{% if evento_dia %} programa-dia-atividade{% elsif dia_livre %} programa-dia-livre{% endif %}" role="gridcell" aria-label="{{ dia }} de {{ include.nome | downcase }} de {{ include.ano }}{% if evento_dia %}: atividade{% if evento_dia.titulo %} · {{ evento_dia.titulo }}{% endif %}{% elsif dia_livre %}: data livre de atividade{% endif %}">
                     <span class="programa-dia-numero">{{ dia }}</span>
                 </div>
             {% else %}
