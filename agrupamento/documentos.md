@@ -96,7 +96,7 @@ pasta_anos_anteriores: "1vM1rY41dj4YzSqs93DNRp_qybFrHgjAz"
         <h2 class="section-title"><span>📅</span> Datas</h2>
         <div class="documentos-linha-tempo">
             <div class="documentos-marco">
-                <time datetime="2026-10-23">23 de setembro de 2026</time>
+                <time datetime="2026-09-23">23 de setembro de 2026</time>
                 <h3>Conselho de Agrupamento</h3>
             </div>
             <div class="documentos-marco">

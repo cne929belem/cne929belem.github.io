@@ -2,7 +2,7 @@
 layout: default
 title: Equipa | Agrupamento 929 - Belém
 main_class: pagina-com-hero
-ultima_atualizacao: 22/10/2026
+ultima_atualizacao: 26/12/2026
 ---
 <style>
   .pagina-cabecalho { position: relative; z-index: 2; max-width: 1200px; height: 100%; margin: 0 auto; padding: 78px 28px 22px; color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
@@ -208,7 +208,7 @@ ultima_atualizacao: 22/10/2026
     <span aria-hidden="true">🗳️</span>
     <div>
       <strong>Mandato em exercício: 2026 - 2029</strong><br>
-      A eleição para a Chefia de Agrupamento realizou-se a 24 de outubro de 2026, tendo sido eleita a candidata única. Mais informações em breve no <a href="{{ '/assets/docs/0929_AerturaProcessoEleitoral.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">aqui</a>.
+      A eleição para a Chefia de Agrupamento realizou-se a 24 de outubro de 2026, tendo sido eleita a candidata única. Consulta a <a href="{{ '/assets/docs/0929_AerturaProcessoEleitoral.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">documentação do processo eleitoral</a>.
     </div>
   </div>
 </section>

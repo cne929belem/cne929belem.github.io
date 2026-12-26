@@ -2,7 +2,7 @@
 layout: default
 title: Inscrições em Atividades | Agrupamento 929 - Belém
 main_class: pagina-com-hero
-ultima_atualizacao: 10/10/2026
+ultima_atualizacao: 26/12/2026
 ---
 {% comment %}
   Lista todas as inscrições com "ativo: true", da coleção _inscricoes/.
@@ -58,7 +58,7 @@ ultima_atualizacao: 10/10/2026
                 <a class="timeline-item" href="{{ '/agrupamento/noticias.html#conselho-guias-investidura-guias' | relative_url }}">
                     <time datetime="2026-10-24">24 out 2026</time>
                     <h3>Investidura de Guias</h3>
-                    <p>Compromisso de serviço e responsabilidade para com a patrulha.</p>
+                    <p>Compromisso de serviço e responsabilidade para com o seu grupo (Bando, Tripulação, Equipagem ou Companha).</p>
                 </a>
                 <a class="timeline-item" href="{{ '/atividades/acagrup-2026.html' | relative_url }}">
                     <time datetime="2026-08-05">05 ago 2026</time>

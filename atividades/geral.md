@@ -2,7 +2,7 @@
 layout: default
 title: Atividades | 929 - Belém
 main_class: pagina-com-hero
-ultima_atualizacao: 10/10/2026
+ultima_atualizacao: 26/12/2026
 ---
 <style>
   .pagina-cabecalho { position: relative; z-index: 2; max-width: 1200px; height: 100%; margin: 0 auto; padding: 78px 28px 22px; color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
@@ -127,7 +127,7 @@ ultima_atualizacao: 10/10/2026
         <a class="linha-tempo-cartao" href="{{ '/agrupamento/noticias.html#conselho-guias-investidura-guias' | relative_url }}">
           <time datetime="2026-10-24">24 outubro 2026</time>
           <h3>Investidura de Guias</h3>
-          <p>Compromisso de serviço e responsabilidade para com a patrulha.</p>
+          <p>Compromisso de serviço e responsabilidade para com o seu grupo (Bando, Tripulação, Equipagem ou Companha).</p>
         </a>
       </li>
       <li class="linha-tempo-item linha-tempo-futuro">
