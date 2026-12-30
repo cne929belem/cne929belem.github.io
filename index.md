@@ -20,7 +20,7 @@ ultima_atualizacao: 10/10/2026
 
 <section class="hero" id="hero">
   {% for imagem in imagens_carrossel %}
-  <div class="hero-slide{% if forloop.first %} ativo{% endif %}" style="background-image: url('{{ imagem.path | relative_url }}')"></div>
+  <div class="hero-slide{% if forloop.first %} ativo{% endif %}"{% if forloop.first %} style="background-image: url('{{ imagem.path | relative_url }}')"{% else %} data-fundo="{{ imagem.path | relative_url }}"{% endif %}></div>
   {% endfor %}
 
   <button class="seta-carrossel seta-esquerda" aria-label="Imagem anterior" onclick="mudarSlide(-1)">‹</button>
@@ -94,7 +94,18 @@ ultima_atualizacao: 10/10/2026
   const semMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let temporizador;
 
+  // Só descarrega cada fotografia quando está quase a ser mostrada
+  function carregarSlide(indice) {
+    const slide = slides[(indice + slides.length) % slides.length];
+    if (!slide || !slide.dataset.fundo) return;
+    slide.style.backgroundImage = `url("${slide.dataset.fundo}")`;
+    delete slide.dataset.fundo;
+  }
+
   function mostrarSlide(indice) {
+    carregarSlide(indice);
+    carregarSlide(indice + 1);
+    carregarSlide(indice - 1);
     slides[slideAtual].classList.remove('ativo');
     pontos[slideAtual].classList.remove('ativo');
     slideAtual = indice;
@@ -112,6 +123,7 @@ ultima_atualizacao: 10/10/2026
   function iniciarAutoplay() { temporizador = setInterval(() => avancar(1), 6000); }
   function reiniciarAutoplay() { clearInterval(temporizador); if (!semMovimento) iniciarAutoplay(); }
   if (!semMovimento) iniciarAutoplay();
+  window.addEventListener('load', () => { carregarSlide(1); carregarSlide(-1); });
 
   const listaNoticias = document.getElementById('listaNoticias');
   const botaoMaisNoticias = document.getElementById('verMaisNoticias');

@@ -1061,11 +1061,11 @@ input.trigger-outro:checked ~ .conditional-field-outro-only { display: block; }
 
   .pontos-carrossel {
     position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
-    width: 150px; height: 30px; box-sizing: border-box;
+    width: max-content; min-width: 150px; height: 30px; box-sizing: border-box;
     display: flex; align-items: center; justify-content: center; gap: 8px; z-index: 20;
   }
   .ponto {
-    width: 9px; height: 9px; border-radius: 50%;
+    width: 9px; height: 9px; flex: none; border-radius: 50%;
     background: rgba(255,255,255,0.4); cursor: pointer; border: none; padding: 0;
   }
   .ponto.ativo { background: #fff; }
@@ -1727,7 +1727,7 @@ input.trigger-outro:checked ~ .conditional-field-outro-only { display: block; }
         .seta-carrossel { width: 44px; height: 44px; font-size: 18px; }
         .seta-esquerda { left: 12px; }
         .seta-direita { right: 12px; }
-        .pontos-carrossel { bottom: 14px; }
+        .pontos-carrossel { bottom: 14px; gap: 6px; }
         .feed { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 34px 18px 26px; }
         .feed > *, .noticia-item > div { min-width: 0; }
         .noticia-item { gap: 12px; align-items: center; }
